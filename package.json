@@ -45,7 +45,7 @@
     "@types/node-fetch": "2.6.3",
     "@types/shelljs": "0.8.15",
     "@types/unzipper": "0.10.11",
-    "esbuild": "0.25.2",
+    "esbuild": "0.28.1",
     "eslint": "9.25.1",
     "eslint-config-deepcrawl": "14.4.2",
     "globals": "16.0.0",
